@@ -1,0 +1,16 @@
+{
+  "name": "@lorekit/docmesh",
+  "version": "0.0.1",
+  "description": "Docmesh CLI (Lorekit): LLM-driven documentation generator",
+  "private": true,
+  "bin": {
+    "docm": "src/cli.js",
+    "lore": "src/cli.js"
+  },
+  "scripts": {
+    "build": "node -e \"console.log('build @lorekit/docmesh (stub)')\"",
+    "start": "node src/cli.js"
+  }
+}
+
+

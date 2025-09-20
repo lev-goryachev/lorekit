@@ -1,0 +1,16 @@
+{
+  "name": "lorekit",
+  "private": true,
+  "version": "0.0.1",
+  "description": "Lorekit monorepo (LLM-driven dev tools). Includes Docmesh CLI.",
+  "workspaces": [
+    "tools/*"
+  ],
+  "scripts": {
+    "build": "npm run -w @lorekit/docmesh build",
+    "lint": "echo 'no lint yet'",
+    "ci": "npm ci && npm run build"
+  }
+}
+
+
